@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ascii-arti documentation: getting started, tools reference, keyboard shortcuts, export formats and FAQ.">
+<meta name="theme-color" content="#0b0d12">
+<title>Documentation — Ascii-arti</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-brand" href="index.html">
+    <pre class="brand-logo" aria-hidden="true">┌───┐
+│ A │
+└───┘</pre>
+    <span>Ascii-arti</span>
+  </a>
+  <nav class="site-nav" aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="docs.html" class="active">Docs</a>
+    <a href="changelog.html">Changelog</a>
+    <a href="about.html">About</a>
+    <a href="studio.html" class="nav-cta">Open Studio →</a>
+  </nav>
+</header>
+
+<main class="page-main">
+  <div class="page-kicker">Documentation</div>
+  <h1>How to use Ascii-arti</h1>
+  <p class="page-lead">
+    Everything you need to go from a blank grid to exported art. Press
+    <kbd>?</kbd> inside the studio for the shortcut list at any time.
+  </p>
+
+  <div class="card-grid">
+    <a class="doc-card" href="#getting-started"><span class="ai">▸</span><h3>Getting started</h3><p>Your first strokes in under a minute.</p></a>
+    <a class="doc-card" href="#tools"><span class="ai">/</span><h3>Tools reference</h3><p>All 16 tools, brushes and selections.</p></a>
+    <a class="doc-card" href="#shortcuts"><span class="ai">⌘</span><h3>Shortcuts</h3><p>Full keyboard mapping.</p></a>
+    <a class="doc-card" href="#export"><span class="ai">↧</span><h3>Export &amp; import</h3><p>Seven formats in, anything out.</p></a>
+  </div>
+
+  <h2 id="getting-started">Getting started</h2>
+  <ol>
+    <li><b>Open the studio</b> — hit <a href="studio.html">Open Studio</a>. A 120×40 grid appears on a checkerboard (transparent) background.</li>
+    <li><b>Choose a brush</b> — the left rail holds every tool. <kbd>B</kbd> is the brush; the <b>Brushes</b> panel on the right lists all 14 brush types.</li>
+    <li><b>Set your character and colour</b> — the <b>Chars</b> panel picks the stamped character (16 built-in sets), the <b>Color</b> panel sets foreground and background. <kbd>X</kbd> swaps them.</li>
+    <li><b>Draw</b> — click or drag on the canvas. Size <kbd>[</kbd> <kbd>]</kbd>, opacity and auto-pressure live in the options bar on top.</li>
+    <li><b>Export</b> — <kbd>Ctrl</kbd>+<kbd>E</kbd> opens the export dialog: PNG, text, SVG, HTML, ANSI or project file.</li>
+  </ol>
+
+  <div class="callout">
+    <b>Tip:</b> drop an image file straight onto the canvas to open the
+    image→ASCII converter, or hold <kbd>Alt</kbd> while dropping to load it as a
+    tracing reference behind the grid. Pasting a screenshot does the same.
+  </div>
+
+  <h2 id="tools">Tools reference</h2>
+
+  <h3>Drawing</h3>
+  <ul>
+    <li><b>Brush</b> <kbd>B</kbd> — paints with the active brush. Supports pressure for auto opacity and auto size, spacing, scatter and hardness. Colour channels: foreground, background or both.</li>
+    <li><b>Eraser</b> <kbd>E</kbd> — clears cells back to transparent.</li>
+    <li><b>Fill</b> <kbd>G</kbd> — flood fill by colour (with tolerance), character, or both; fills empty space with the current character so nothing stays invisible.</li>
+    <li><b>Line / Rectangle / Ellipse</b> <kbd>L</kbd> <kbd>R</kbd> <kbd>O</kbd> — shape tools with fill or stroke modes and keep/replace character control.</li>
+    <li><b>Gradient</b> <kbd>D</kbd> — drag to lay a linear, radial or angular gradient between the foreground and background colours; optional shaded-character output.</li>
+    <li><b>Text</b> <kbd>T</kbd> — click the canvas and type; <kbd>Enter</kbd> places the text, <kbd>Esc</kbd> cancels. Works with the on-screen keyboard on touch devices.</li>
+    <li><b>Eyedropper</b> <kbd>I</kbd> — samples colour <i>and</i> character from the topmost layer. <kbd>Alt</kbd>-click works with any tool.</li>
+    <li><b>Stamp</b> <kbd>S</kbd> — places decorative ASCII stamps (star, frame, arrow, tree, skull…).</li>
+  </ul>
+
+  <h3>Selection</h3>
+  <ul>
+    <li><b>Select</b> <kbd>M</kbd> — rectangular marquee with marching ants.</li>
+    <li><b>Lasso</b> <kbd>Q</kbd> — freehand selection region.</li>
+    <li><b>Magic wand</b> <kbd>W</kbd> — click to select a connected (or global) region matching colour, character, or both, with an adjustable tolerance.</li>
+    <li>All selection tools support <b>New / Add / Subtract / Intersect</b> modes in the options bar. Grow, shrink and invert live under the <b>Select</b> menu.</li>
+    <li><b>Move</b> <kbd>V</kbd> — drags the selected content (or the whole layer when nothing is selected). Arrow keys nudge the selection.</li>
+  </ul>
+
+  <h3>Brush engine</h3>
+  <p>
+    Fourteen presets share one engine: <b>size</b>, <b>opacity</b>, <b>flow</b>,
+    <b>spacing</b>, <b>scatter</b> and <b>hardness</b> are all adjustable in the
+    Brushes panel. <b>Auto opacity</b> and <b>auto size</b> map Apple Pencil /
+    stylus pressure (and stroke velocity for mouse) onto the stroke, so lines
+    taper naturally. Presets include pencil, round, calligraphy, airbrush, spray
+    can, marker, shading ramp (pressure picks the ramp character), dither,
+    charset cycle, palette jitter, gradient pen, outline, eraser and text stamp.
+  </p>
+
+  <h3>Layers</h3>
+  <p>
+    The <b>Layers</b> panel stacks cells with per-layer <b>opacity</b>,
+    <b>visibility</b>, <b>lock</b> and <b>blend mode</b> (normal, multiply,
+    screen, overlay, lighten, difference). Add, duplicate, reorder, merge down,
+    flatten — or load an image as a <b>reference layer</b> that renders behind
+    the grid for tracing (toggle under View → Show reference images).
+  </p>
+
+  <h3>Adjustments &amp; filters</h3>
+  <p>
+    The <b>Image</b> menu applies operations to the active layer or the current
+    selection: invert, grayscale, contrast boost, threshold, cleanup, character
+    randomisation, density remap, case changes, flips and 90° rotation of the
+    whole document.
+  </p>
+
+  <h2 id="shortcuts">Keyboard shortcuts</h2>
+  <table class="shortcut-table">
+    <thead><tr><th>Action</th><th>Keys</th></tr></thead>
+    <tbody>
+      <tr><td>Brush / Eraser / Fill</td><td><kbd>B</kbd> <kbd>E</kbd> <kbd>G</kbd></td></tr>
+      <tr><td>Line / Rect / Ellipse / Gradient</td><td><kbd>L</kbd> <kbd>R</kbd> <kbd>O</kbd> <kbd>D</kbd></td></tr>
+      <tr><td>Text / Eyedropper / Stamp</td><td><kbd>T</kbd> <kbd>I</kbd> <kbd>S</kbd></td></tr>
+      <tr><td>Select / Lasso / Wand / Move</td><td><kbd>M</kbd> <kbd>Q</kbd> <kbd>W</kbd> <kbd>V</kbd></td></tr>
+      <tr><td>Pan / Zoom tools</td><td><kbd>H</kbd> <kbd>Z</kbd> · hold <kbd>Space</kbd> to pan</td></tr>
+      <tr><td>Undo / Redo</td><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd></td></tr>
+      <tr><td>Cut / Copy / Paste</td><td><kbd>Ctrl</kbd>+<kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd></td></tr>
+      <tr><td>Select all / Deselect</td><td><kbd>Ctrl</kbd>+<kbd>A</kbd> / <kbd>Ctrl</kbd>+<kbd>D</kbd></td></tr>
+      <tr><td>Clear selection</td><td><kbd>Delete</kbd></td></tr>
+      <tr><td>Brush size smaller / larger</td><td><kbd>[</kbd> / <kbd>]</kbd></td></tr>
+      <tr><td>Swap colours</td><td><kbd>X</kbd></td></tr>
+      <tr><td>Zoom in / out</td><td><kbd>Ctrl</kbd>+<kbd>+</kbd> / <kbd>Ctrl</kbd>+<kbd>−</kbd> · scroll wheel</td></tr>
+      <tr><td>Fit view / 100%</td><td><kbd>Ctrl</kbd>+<kbd>0</kbd> / <kbd>Ctrl</kbd>+<kbd>1</kbd></td></tr>
+      <tr><td>Toggle grid lines</td><td><kbd>'</kbd></td></tr>
+      <tr><td>Toggle panels</td><td><kbd>Tab</kbd></td></tr>
+      <tr><td>Save / Open / Export</td><td><kbd>Ctrl</kbd>+<kbd>S</kbd> <kbd>O</kbd> <kbd>E</kbd></td></tr>
+      <tr><td>New document</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></td></tr>
+      <tr><td>Preferences</td><td><kbd>Ctrl</kbd>+<kbd>,</kbd></td></tr>
+      <tr><td>Shortcuts dialog</td><td><kbd>?</kbd></td></tr>
+      <tr><td>Sample background colour</td><td><kbd>Alt</kbd>+click with eyedropper</td></tr>
+      <tr><td>Temporarily pan</td><td>hold <kbd>Space</kbd> + drag</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <b>Touch gestures:</b> one finger draws · two fingers pan &amp; pinch-zoom ·
+    two-finger tap = undo · three-finger tap = redo. The bottom bar on phones
+    keeps undo, redo, colours, layers and export one tap away.
+  </div>
+
+  <h2 id="export">Export &amp; import</h2>
+  <h3>Export (File → Export, <kbd>Ctrl</kbd>+<kbd>E</kbd>)</h3>
+  <ul>
+    <li><b>PNG</b> — rasterised art at 1×–16× scale with optional transparent background.</li>
+    <li><b>Text</b> — plain <code>.txt</code>, ready for terminals and forums.</li>
+    <li><b>SVG</b> — vector text runs that stay crisp at any size.</li>
+    <li><b>HTML</b> — a standalone page with coloured spans; open it anywhere.</li>
+    <li><b>ANSI</b> — truecolor SGR escapes for terminals that support 24-bit colour.</li>
+    <li><b>Project</b> — editable <code>.ascii-art.json</code> with every layer intact.</li>
+    <li><b>Palette</b> — your swatches as a GIMP <code>.gpl</code> file.</li>
+  </ul>
+  <p>
+    <b>Copy as</b> (Edit menu) puts plain text, rich HTML or a PNG image on the
+    system clipboard for pasting into other apps.
+  </p>
+
+  <h3>Import</h3>
+  <ul>
+    <li><b>Project</b> — <code>.ascii-art.json</code> files reopen with full fidelity.</li>
+    <li><b>Text</b> — any <code>.txt</code> becomes a document sized to its content.</li>
+    <li><b>ANSI art</b> — 16-colour, 256-colour and truecolour SGR sequences are parsed back into cells.</li>
+    <li><b>Images</b> — open, paste or drop an image to convert it to ASCII, or hold <kbd>Alt</kbd>-drop to use it as a reference.</li>
+    <li><b>Palettes</b> — <code>.gpl</code> or JSON colour lists replace the palette.</li>
+  </ul>
+
+  <h2 id="faq">FAQ</h2>
+  <h3>Where is my art stored?</h3>
+  <p>Nowhere but your browser. The studio autosaves to local storage every few seconds and restores your session when you return. Use <b>File → Save project</b> to download a portable copy.</p>
+  <h3>Why do characters look different on my machine?</h3>
+  <p>Rendering uses your system monospace font — change it under Preferences → Canvas. Exported PNGs bake in the current font, so they look the same everywhere.</p>
+  <h3>Can I work offline?</h3>
+  <p>Yes. The whole app is static files with no external dependencies; once loaded it keeps running without a network.</p>
+  <h3>How do I get crisp pixel-perfect output?</h3>
+  <p>Set grid lines on, zoom to 100% (<kbd>Ctrl</kbd>+<kbd>1</kbd>), and export PNG at a scale that's a multiple of your cell size.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <pre class="footer-ascii">┌───┐
+│ A │
+└───┘</pre>
+      <p class="footer-about">Ascii-arti is a professional, browser-based ASCII art studio. Your artwork never leaves your device.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Product</h4>
+      <a href="studio.html">Studio</a>
+      <a href="docs.html">Documentation</a>
+      <a href="changelog.html">Changelog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Learn</h4>
+      <a href="docs.html#getting-started">Getting started</a>
+      <a href="docs.html#tools">Tools reference</a>
+      <a href="docs.html#shortcuts">Keyboard shortcuts</a>
+      <a href="docs.html#export">Export formats</a>
+    </div>
+    <div class="footer-col">
+      <h4>Project</h4>
+      <a href="about.html">About</a>
+      <a href="changelog.html">Update log</a>
+      <a href="studio.html">Launch app</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ascii-arti. Runs entirely in your browser.</span>
+    <span class="mono">v1.4.0 · built with HTML, CSS &amp; JS</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('aa.settings');
+      if (t) { var s = JSON.parse(t); if (s && s.theme) document.documentElement.setAttribute('data-theme', s.theme); }
+    } catch (e) { /* default */ }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ascii-arti update log — every feature and improvement, release by release.">
+<meta name="theme-color" content="#0b0d12">
+<title>Changelog — Ascii-arti</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-brand" href="index.html">
+    <pre class="brand-logo" aria-hidden="true">┌───┐
+│ A │
+└───┘</pre>
+    <span>Ascii-arti</span>
+  </a>
+  <nav class="site-nav" aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="docs.html">Docs</a>
+    <a href="changelog.html" class="active">Changelog</a>
+    <a href="about.html">About</a>
+    <a href="studio.html" class="nav-cta">Open Studio →</a>
+  </nav>
+</header>
+
+<main class="page-main">
+  <div class="page-kicker">Release notes</div>
+  <h1>Update log</h1>
+  <p class="page-lead">
+    Every feature, improvement and fix in Ascii-arti — release by release.
+    The studio also shows this log under <b>Help → What’s new</b>.
+  </p>
+  <div id="log"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <pre class="footer-ascii">┌───┐
+│ A │
+└───┘</pre>
+      <p class="footer-about">Ascii-arti is a professional, browser-based ASCII art studio. Your artwork never leaves your device.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Product</h4>
+      <a href="studio.html">Studio</a>
+      <a href="docs.html">Documentation</a>
+      <a href="changelog.html">Changelog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Learn</h4>
+      <a href="docs.html#getting-started">Getting started</a>
+      <a href="docs.html#tools">Tools reference</a>
+      <a href="docs.html#shortcuts">Keyboard shortcuts</a>
+      <a href="docs.html#export">Export formats</a>
+    </div>
+    <div class="footer-col">
+      <h4>Project</h4>
+      <a href="about.html">About</a>
+      <a href="changelog.html">Update log</a>
+      <a href="studio.html">Launch app</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ascii-arti. Runs entirely in your browser.</span>
+    <span class="mono" id="ver">v1.4.0</span>
+  </div>
+</footer>
+
+<script src="js/changelog-data.js"></script>
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('aa.settings');
+      if (t) { var s = JSON.parse(t); if (s && s.theme) document.documentElement.setAttribute('data-theme', s.theme); }
+    } catch (e) { /* default */ }
+
+    var root = document.getElementById('log');
+    var data = window.AA_CHANGELOG || { entries: [], version: '?' };
+    document.getElementById('ver').textContent = 'v' + data.version;
+
+    data.entries.forEach(function (u) {
+      var entry = document.createElement('div');
+      entry.className = 'changelog-entry';
+
+      var head = document.createElement('div');
+      var ver = document.createElement('span');
+      ver.className = 'changelog-ver';
+      ver.textContent = 'v' + u.version;
+      head.appendChild(ver);
+      if (u.tag === 'current') {
+        var latest = document.createElement('span');
+        latest.className = 'changelog-tag new';
+        latest.textContent = 'Latest';
+        head.appendChild(latest);
+      } else if (u.tag === 'initial') {
+        var init = document.createElement('span');
+        init.className = 'changelog-tag';
+        init.textContent = 'Initial';
+        head.appendChild(init);
+      }
+      entry.appendChild(head);
+
+      var date = document.createElement('div');
+      date.className = 'changelog-date';
+      date.textContent = u.date;
+      entry.appendChild(date);
+
+      var list = document.createElement('ul');
+      list.className = 'changelog-list';
+      u.items.forEach(function (it) {
+        var li = document.createElement('li');
+        li.textContent = it;
+        list.appendChild(li);
+      });
+      entry.appendChild(list);
+      root.appendChild(entry);
+    });
+  })();
+</script>
+</body>
+</html>

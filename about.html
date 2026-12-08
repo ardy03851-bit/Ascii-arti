@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="About Ascii-arti — a professional, privacy-first ASCII art studio that runs entirely in your browser.">
+<meta name="theme-color" content="#0b0d12">
+<title>About — Ascii-arti</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-brand" href="index.html">
+    <pre class="brand-logo" aria-hidden="true">┌───┐
+│ A │
+└───┘</pre>
+    <span>Ascii-arti</span>
+  </a>
+  <nav class="site-nav" aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="docs.html">Docs</a>
+    <a href="changelog.html">Changelog</a>
+    <a href="about.html" class="active">About</a>
+    <a href="studio.html" class="nav-cta">Open Studio →</a>
+  </nav>
+</header>
+
+<main class="page-main">
+  <div class="page-kicker">About</div>
+  <h1>Ascii-arti</h1>
+  <p class="page-lead">
+    A serious, full-featured ASCII art studio that runs entirely in your
+    browser — built for artists who want real tools, not a toy generator.
+  </p>
+
+  <pre class="hero-logo" style="display:block; text-align:center; margin: 0 auto 34px;" aria-hidden="true"> █████╗ ██╗     ███████╗██╗ ██████╗ ███╗   ███╗
+██╔══██╗██║     ██╔════╝██║██╔════╝ ████╗ ████║
+███████║██║     █████╗  ██║██║  ███╗██╔████╔██║
+██╔══██║██║     ██╔══╝  ██║██║   ██║██║╚██╔╝██║
+██║  ██║███████╗██║     ██║╚██████╔╝██║ ╚═╝ ██║
+╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝ ╚═════╝ ╚═╝     ╚═╝</pre>
+
+  <h2>What it is</h2>
+  <p>
+    Ascii-arti is a complete studio for creating and editing ASCII art:
+    a pressure-aware brush engine with 14 brushes, a layer system with blend
+    modes, precision selections (marquee, lasso, magic wand), gradients,
+    flood fill, shapes, stamps, an on-canvas text tool, and a full
+    image-to-ASCII converter with nine visual presets.
+  </p>
+  <p>
+    Everything renders on an HTML canvas over a typed cell grid, so large
+    documents stay responsive — and the same pointer pipeline drives mouse,
+    trackpad, touch and Apple Pencil with no separate code paths.
+  </p>
+
+  <h2>Privacy first</h2>
+  <p>
+    There is no backend. No accounts, no telemetry, no uploads. Your documents
+    autosave to your browser's local storage and export as files you control.
+    Closing the tab means the art stays exactly where it was — on your device.
+  </p>
+
+  <h2>Built for every screen</h2>
+  <ul>
+    <li><b>Desktop</b> — full keyboard mapping, hover previews, wheel zoom, drag &amp; drop.</li>
+    <li><b>iPad</b> — one finger draws, two fingers pan and pinch, tap gestures for undo/redo, Apple Pencil pressure for auto size and opacity, safe-area aware layout.</li>
+    <li><b>Phone</b> — collapsible panels and a quick-action bottom bar; the canvas keeps the majority of the screen.</li>
+  </ul>
+
+  <h2>Technology</h2>
+  <p>
+    Plain HTML, CSS and JavaScript — no frameworks, no build step, no runtime
+    dependencies. That keeps the app fast, auditable and trivially hostable on
+    any static file server. The source lives in the project repository.
+  </p>
+
+  <div class="callout">
+    <b>Version</b> <span id="ver">1.4.0</span> — see the
+    <a href="changelog.html">update log</a> for everything that shipped, or open
+    <b>Help → What’s new</b> inside the studio.
+  </div>
+
+  <h2>Quick links</h2>
+  <div class="card-grid">
+    <a class="doc-card" href="studio.html"><span class="ai">▸</span><h3>Launch studio</h3><p>Start drawing right now — no sign-up.</p></a>
+    <a class="doc-card" href="docs.html"><span class="ai">≡</span><h3>Documentation</h3><p>Guides, tools reference and shortcuts.</p></a>
+    <a class="doc-card" href="changelog.html"><span class="ai">↺</span><h3>Update log</h3><p>Every release, feature by feature.</p></a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <pre class="footer-ascii">┌───┐
+│ A │
+└───┘</pre>
+      <p class="footer-about">Ascii-arti is a professional, browser-based ASCII art studio. Your artwork never leaves your device.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Product</h4>
+      <a href="studio.html">Studio</a>
+      <a href="docs.html">Documentation</a>
+      <a href="changelog.html">Changelog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Learn</h4>
+      <a href="docs.html#getting-started">Getting started</a>
+      <a href="docs.html#tools">Tools reference</a>
+      <a href="docs.html#shortcuts">Keyboard shortcuts</a>
+      <a href="docs.html#export">Export formats</a>
+    </div>
+    <div class="footer-col">
+      <h4>Project</h4>
+      <a href="about.html">About</a>
+      <a href="changelog.html">Update log</a>
+      <a href="studio.html">Launch app</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ascii-arti. Runs entirely in your browser.</span>
+    <span class="mono">v1.4.0 · built with HTML, CSS &amp; JS</span>
+  </div>
+</footer>
+
+<script src="js/changelog-data.js"></script>
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('aa.settings');
+      if (t) { var s = JSON.parse(t); if (s && s.theme) document.documentElement.setAttribute('data-theme', s.theme); }
+    } catch (e) { /* default */ }
+    if (window.AA_CHANGELOG) {
+      document.getElementById('ver').textContent = AA_CHANGELOG.version;
+    }
+  })();
+</script>
+</body>
+</html>

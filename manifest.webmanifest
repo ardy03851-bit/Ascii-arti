@@ -1,0 +1,17 @@
+{
+  "name": "Ascii-arti — Web ASCII Art Studio",
+  "short_name": "Ascii-arti",
+  "description": "A professional, full-featured ASCII art studio that runs in your browser. Draw, paint, select, convert images and export.",
+  "start_url": "./studio.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "categories": ["graphics", "productivity", "utilities"],
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

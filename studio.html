@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="Ascii-arti — professional web ASCII art studio. Draw, paint and convert images into ASCII art with layers, brushes, gradients and rich export options.">
+<meta name="theme-color" content="#0b0d12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Ascii-arti — Web ASCII Art Studio">
+<meta property="og:description" content="A serious, full-featured ASCII art studio for any device. Brushes, layers, selections, gradients, image conversion and rich export.">
+<meta property="og:type" content="website">
+<title>Ascii-arti — Web ASCII Art Studio</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<div id="app" class="app">
+
+  <!-- ======= Top menu bar ======= -->
+  <header class="menubar" role="menubar">
+    <div class="menubar-brand" id="brand" title="Ascii-arti">
+      <pre class="brand-logo" aria-hidden="true">┌───┐
+│ A │
+└───┘</pre>
+      <span class="brand-name">Ascii-arti</span>
+    </div>
+    <nav class="menus" id="menus" aria-label="Main menu"></nav>
+    <div class="menubar-doc" id="docTitle">Untitled</div>
+    <div class="menubar-actions">
+      <button class="icon-btn" id="btn-undo" title="Undo (Ctrl+Z)" aria-label="Undo"><span class="ai">↺</span></button>
+      <button class="icon-btn" id="btn-redo" title="Redo (Ctrl+Y)" aria-label="Redo"><span class="ai">↻</span></button>
+      <span class="vsep"></span>
+      <button class="icon-btn" id="btn-theme" title="Toggle theme" aria-label="Toggle theme"><span class="ai">◐</span></button>
+      <button class="icon-btn" id="btn-help" title="Shortcuts &amp; help (?)" aria-label="Help"><span class="ai">?</span></button>
+    </div>
+  </header>
+
+  <div class="main">
+
+    <!-- ======= Left tool rail ======= -->
+    <aside class="toolrail" id="toolrail" aria-label="Tools"></aside>
+
+    <!-- ======= Center: options bar + canvas ======= -->
+    <div class="center">
+      <div class="optionsbar" id="optionsbar" role="toolbar" aria-label="Tool options"></div>
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="grid" class="grid-canvas"></canvas>
+        <canvas id="overlay" class="overlay-canvas"></canvas>
+        <div class="canvas-hint" id="canvasHint">Start drawing — or drop an image to convert it to ASCII</div>
+        <!-- floating text-tool input -->
+        <textarea id="textToolInput" class="text-tool-input" spellcheck="false" autocomplete="off" hidden></textarea>
+      </div>
+      <div class="statusbar" id="statusbar">
+        <span class="status-cell" id="statusCoords">—</span>
+        <span class="status-cell" id="statusSize">120×40</span>
+        <span class="status-cell" id="statusSel"></span>
+        <span class="status-cell status-msg" id="statusMsg">Ready</span>
+        <span class="status-spacer"></span>
+        <span class="status-cell" id="statusZoom">100%</span>
+        <input type="range" id="zoomSlider" class="zoom-slider" min="10" max="640" value="100" aria-label="Zoom">
+      </div>
+    </div>
+
+    <!-- ======= Right dock: panels ======= -->
+    <aside class="dock" id="dock" aria-label="Panels">
+      <div class="dock-tabs" id="dockTabs" role="tablist"></div>
+      <div class="dock-body" id="dockBody"></div>
+    </aside>
+  </div>
+
+  <!-- ======= Mobile bottom bar ======= -->
+  <nav class="mobilebar" id="mobilebar" aria-label="Quick actions"></nav>
+</div>
+
+<!-- overlay roots -->
+<div id="menu-root"></div>
+
+<script src="js/core/util.js"></script>
+<script src="js/core/state.js"></script>
+<script src="js/core/grid.js"></script>
+<script src="js/core/history.js"></script>
+<script src="js/core/charsets.js"></script>
+<script src="js/core/brushes.js"></script>
+<script src="js/core/renderer.js"></script>
+<script src="js/core/tools.js"></script>
+<script src="js/core/image2ascii.js"></script>
+<script src="js/core/io.js"></script>
+<script src="js/ui/dialogs.js"></script>
+<script src="js/ui/panels.js"></script>
+<script src="js/ui/menus.js"></script>
+<script src="js/ui/texttool.js"></script>
+<script src="js/ui/export.js"></script>
+<script src="js/ui/settings.js"></script>
+<script src="js/changelog-data.js"></script>
+<script src="js/ui/updates.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
