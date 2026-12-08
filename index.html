@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ascii-arti — a professional web ASCII art studio. Draw with 14 brushes, manage layers, convert images to ASCII art, apply gradients and export to PNG, SVG, HTML, ANSI and more. Works on desktop, tablet and phone.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:title" content="Ascii-arti — Web ASCII Art Studio">
+<meta property="og:description" content="A serious, full-featured ASCII art studio that runs in your browser. Brushes, layers, selections, gradients, image conversion and rich export.">
+<meta property="og:type" content="website">
+<title>Ascii-arti — Professional Web ASCII Art Studio</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-brand" href="index.html">
+    <pre class="brand-logo" aria-hidden="true">┌───┐
+│ A │
+└───┘</pre>
+    <span>Ascii-arti</span>
+  </a>
+  <nav class="site-nav" aria-label="Site">
+    <a href="index.html" class="active">Home</a>
+    <a href="docs.html">Docs</a>
+    <a href="changelog.html">Changelog</a>
+    <a href="about.html">About</a>
+    <a href="studio.html" class="nav-cta">Open Studio →</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ Hero ============ -->
+  <section class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <pre class="hero-logo" aria-hidden="true"> █████╗ ██╗     ███████╗██╗ ██████╗ ███╗   ███╗
+██╔══██╗██║     ██╔════╝██║██╔════╝ ████╗ ████║
+███████║██║     █████╗  ██║██║  ███╗██╔████╔██║
+██╔══██║██║     ██╔══╝  ██║██║   ██║██║╚██╔╝██║
+██║  ██║███████╗██║     ██║╚██████╔╝██║ ╚═╝ ██║
+╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝ ╚═════╝ ╚═╝     ╚═╝</pre>
+      <h1>The <span class="grad">ASCII art studio</span><br>that runs in your browser</h1>
+      <p class="hero-sub">
+        Draw, paint and convert — with a real brush engine, layers, selections,
+        gradients and image-to-ASCII conversion. No install, no account.
+        Built for desktop, iPad and phone.
+      </p>
+      <div class="hero-cta">
+        <a class="btn-hero btn-hero-primary" href="studio.html">
+          <span class="ai">▸</span> Launch the Studio
+        </a>
+        <a class="btn-hero btn-hero-ghost" href="docs.html">Read the docs</a>
+      </div>
+      <div class="hero-meta">
+        <span>14 brushes</span>·<span>Layer blending</span>·<span>Magic wand &amp; lasso</span>·<span>PNG · SVG · ANSI · HTML</span>
+      </div>
+    </div>
+
+    <div class="hero-shot">
+      <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>&nbsp; studio.html — Ascii-arti</div>
+      <img src="assets/hero-shot.png" alt="Screenshot of the Ascii-arti studio showing the brush tool, colour picker and layers panel" width="1440" height="900" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ============ Features ============ -->
+  <section class="section">
+    <div class="section-head">
+      <h2>Everything a serious ASCII artist needs</h2>
+      <p>A complete studio engine — not a toy text generator.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">/</div>
+        <h3>14 brushes</h3>
+        <p>Pencil, round, calligraphy, airbrush, spray, marker, shading ramp, dither, charset cycle, palette jitter, gradient pen, outline, eraser and text stamp — with spacing, scatter, hardness, flow and auto opacity/size from pen pressure.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">≡</div>
+        <h3>Real layers</h3>
+        <p>Stack layers with per-layer opacity, visibility, locking and blend modes — normal, multiply, screen, overlay, lighten and difference. Duplicate, merge down, flatten, reorder.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">[]</div>
+        <h3>Precision selection</h3>
+        <p>Rectangular marquee, freehand lasso and a magic wand that matches colour, character, or both — contiguous or global — with add, subtract and intersect modes, grow and shrink.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">*</div>
+        <h3>Image → ASCII</h3>
+        <p>Drop a photo on the canvas and convert it with nine style presets, brightness/contrast/gamma controls, Bayer dithering and monochrome, full-colour, grayscale or colourised output.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">==</div>
+        <h3>Gradients &amp; colour</h3>
+        <p>Linear, radial and angular gradients — solid colour or shaded characters. A full HSV colour picker with hex/RGB entry, managed palettes, recent colours and GIMP palette import/export.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">img</div>
+        <h3>Reference images</h3>
+        <p>Load photos behind the grid at adjustable opacity for tracing, or convert them straight into character art on their own layer.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">↧</div>
+        <h3>Rich export</h3>
+        <p>PNG at up to 16×, SVG vector text, standalone HTML, truecolour ANSI for terminals, plain text and editable project JSON — plus copy as text, rich HTML or PNG to the clipboard.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">↺</div>
+        <h3>History &amp; autosave</h3>
+        <p>Labelled undo history you can scrub in a panel, plus local autosave that restores your session after a refresh — everything stays on your device.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">+</div>
+        <h3>Touch-first</h3>
+        <p>One finger draws, two fingers pan and pinch-zoom, two-finger tap undoes, three-finger tap redoes. Apple Pencil pressure drives auto size and opacity.</p>
+      </div>
+    </div>
+
+    <div class="stats-strip">
+      <div class="stat"><b>14</b><span>brush types</span></div>
+      <div class="stat"><b>16</b><span>character sets</span></div>
+      <div class="stat"><b>7</b><span>export formats</span></div>
+      <div class="stat"><b>0</b><span>servers — 100% local</span></div>
+    </div>
+  </section>
+
+  <!-- ============ How it works ============ -->
+  <section class="section" style="padding-top: 0;">
+    <div class="section-head">
+      <h2>Start in seconds</h2>
+      <p>Three steps from tab to finished art.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">1</div>
+        <h3>Pick a brush &amp; colour</h3>
+        <p>Choose one of 14 brushes, set a character from a set of 16 character sets, and pick foreground and background colours.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">2</div>
+        <h3>Draw — or drop an image</h3>
+        <p>Sketch directly on the grid, or drop a photo to convert it to ASCII, or load it as a tracing reference behind the grid.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">3</div>
+        <h3>Export anywhere</h3>
+        <p>PNG for sharing, ANSI for terminals, HTML for the web, SVG for design tools, or project JSON to continue later.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Final CTA ============ -->
+  <section class="final-cta">
+    <h2>Ready to make some art?</h2>
+    <p>The studio is free, local and open in your browser — no sign-up.</p>
+    <a class="btn-hero btn-hero-primary" href="studio.html"><span class="ai">▸</span> Open Ascii-arti Studio</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <pre class="footer-ascii">┌───┐
+│ A │
+└───┘</pre>
+      <p class="footer-about">Ascii-arti is a professional, browser-based ASCII art studio. Your artwork never leaves your device.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Product</h4>
+      <a href="studio.html">Studio</a>
+      <a href="docs.html">Documentation</a>
+      <a href="changelog.html">Changelog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Learn</h4>
+      <a href="docs.html#getting-started">Getting started</a>
+      <a href="docs.html#tools">Tools reference</a>
+      <a href="docs.html#shortcuts">Keyboard shortcuts</a>
+      <a href="docs.html#export">Export formats</a>
+    </div>
+    <div class="footer-col">
+      <h4>Project</h4>
+      <a href="about.html">About</a>
+      <a href="changelog.html">Update log</a>
+      <a href="studio.html">Launch app</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ascii-arti. Runs entirely in your browser.</span>
+    <span class="mono">v1.4.0 · built with HTML, CSS &amp; JS</span>
+  </div>
+</footer>
+
+<script src="js/core/util.js"></script>
+<script>
+  /* theme persistence across pages */
+  (function () {
+    try {
+      var t = localStorage.getItem('aa.settings');
+      if (t) {
+        var s = JSON.parse(t);
+        if (s && s.theme) document.documentElement.setAttribute('data-theme', s.theme);
+      }
+    } catch (e) { /* default dark */ }
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta && document.documentElement.getAttribute('data-theme') === 'light') {
+      meta.setAttribute('content', '#e9edf4');
+    }
+  })();
+</script>
+</body>
+</html>
